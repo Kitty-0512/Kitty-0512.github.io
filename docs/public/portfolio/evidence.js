@@ -67,6 +67,7 @@ const evidenceGroups = [
   {
     target: 'xhs', title: '个人账号内容与互动', intro: '手撕寿司账号的内容展示、社群和用户投票记录，与企业账号数据分开呈现。',
     items: [
+      ['personal-account-home.png', '手撕寿司｜小红书账号主页', '截图时显示 974 名粉丝'],
       ['personal-829.jpg', '手账与拼贴内容展示', '个人账号'],
       ['personal-830.jpg', '贴纸书及内容展示', '个人账号'],
       ['personal-826.jpg', '近 30 日内容数据', '2026.11.09—12.08'],

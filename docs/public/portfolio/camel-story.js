@@ -60,4 +60,8 @@
     viewer.addEventListener('close', () => viewer.remove());
     document.body.appendChild(viewer); viewer.showModal();
   }));
+  const personalIntro = document.querySelector('#xhs .title-row');
+  if (personalIntro) {
+    personalIntro.insertAdjacentHTML('afterend', '<figure class="xhs-home-proof"><img src="./assets/evidence/personal-account-home.png" alt="手撕寿司的小红书账号主页和作品列表" loading="lazy"><figcaption>手撕寿司｜小红书账号主页 · 截图时显示 974 名粉丝</figcaption></figure>');
+  }
 })();
