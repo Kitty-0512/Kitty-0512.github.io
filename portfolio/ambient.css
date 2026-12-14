@@ -1,0 +1,26 @@
+/* A soft cursor-following wash across the page and every open panel. */
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  body::after{
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index:90;
+    pointer-events:none;
+    background:radial-gradient(circle 380px at var(--ambient-x,50vw) var(--ambient-y,32vh),rgba(224,255,235,.26) 0%,rgba(231,218,255,.16) 35%,rgba(255,255,255,.06) 58%,transparent 78%);
+    opacity:var(--ambient-opacity,.5);
+    mix-blend-mode:screen;
+    transition:opacity .28s ease;
+  }
+  dialog[open]::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    z-index:20;
+    pointer-events:none;
+    border-radius:inherit;
+    background:radial-gradient(circle 310px at var(--ambient-local-x,50%) var(--ambient-local-y,30%),rgba(229,255,239,.33) 0%,rgba(226,216,255,.2) 40%,transparent 75%);
+    opacity:var(--ambient-opacity,.5);
+    mix-blend-mode:screen;
+    transition:opacity .28s ease;
+  }
+}

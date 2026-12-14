@@ -1,0 +1,43 @@
+/* About begins as a compact paper card, then opens into a readable essay. */
+.folder-dialog.is-about{width:min(500px,calc(100vw - 28px));max-height:min(88vh,760px);border-radius:30px;background:#fff;transition:width .36s cubic-bezier(.2,.8,.2,1),max-height .36s ease}
+.folder-dialog.is-about-expanded{width:min(900px,calc(100vw - 30px));max-height:92vh}
+.folder-dialog.is-about .dialog-bar{height:52px;padding:0 18px;background:#fff;border-color:#eeecec}
+.folder-dialog.is-about .folder-content{max-height:calc(min(88vh,760px) - 52px);background:#fff;overflow:auto}
+.folder-dialog.is-about-expanded .folder-content{max-height:calc(92vh - 52px)}
+.folder-content .about-story{width:100%;max-width:none;margin:0;padding:0;background:#fff;color:#25252a;font-weight:400}
+.about-story :is(p,li,button){font-weight:400}
+.about-story :is(h2,h3){letter-spacing:-.025em}
+.about-preview{position:relative;min-height:510px;padding:26px 38px 38px;overflow:hidden;background:#fff}
+.about-preview .about-pill{display:inline-block;padding:8px 16px;border-radius:100px;background:#f1f0ef;color:#77747a;font-size:.78rem;letter-spacing:.04em}
+.about-preview-body{padding:42px 0 0}
+.about-preview h2{margin:0 0 23px;font-size:clamp(1.55rem,3.2vw,2.1rem);line-height:1.3;color:#242328}
+.about-preview p{margin:0 0 15px;font-size:.91rem;line-height:1.85;color:#55515a}
+.about-preview .about-preview-fade{position:absolute;z-index:1;left:0;right:0;bottom:0;height:123px;background:linear-gradient(transparent,#fff 69%);pointer-events:none}
+.about-preview-actions{position:absolute;z-index:2;left:38px;right:38px;bottom:28px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.about-preview-actions small{color:#8d8792;font-size:.73rem}
+.about-preview-actions button,.about-full-back{border:1px solid #e2dee5;border-radius:999px;background:#f4f2f5;color:#5d5369;padding:10px 16px;cursor:pointer;font-size:.84rem;font-weight:650}
+.about-preview-actions button:hover,.about-full-back:hover{background:#eae5ef}
+.about-full{display:none;max-width:790px;margin:0 auto;padding:34px clamp(25px,7vw,77px) 72px}
+.folder-dialog.is-about-expanded .about-preview{display:none}
+.folder-dialog.is-about-expanded .about-full{display:block}
+.folder-dialog.is-about:not(.is-about-expanded) .about-story>.evidence-section{display:none}
+.folder-dialog.is-about-expanded .about-story>.evidence-section{max-width:790px;margin:0 auto;padding:25px clamp(25px,7vw,77px) 65px;border-top:1px solid #ece8ee}
+.folder-dialog.is-about-expanded .about-story>.evidence-section h3{margin-top:0}
+.about-full-back{margin:0 0 34px}
+.about-full .about-eyebrow{margin:0 0 12px;color:#877b90;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}
+.about-full h2{margin:0 0 28px;font-size:clamp(2.3rem,5vw,3.4rem);line-height:1.12;color:#242328}
+.about-full h3{margin:46px 0 17px;font-size:1.2rem;line-height:1.35;color:#333039}
+.about-full p{margin:0 0 16px;font-size:1rem;line-height:1.95;color:#444149}
+.about-full p.about-lead{font-size:1.17rem;color:#29272e}
+.about-full .about-close-thought{margin:44px 0 0;padding:23px 26px;border-left:3px solid #b9a9c7;background:#f6f4f7;color:#393441;font-size:1.18rem;line-height:1.75}
+.about-full .about-close-thought strong{font-weight:650}
+@media(max-width:760px){
+  .folder-dialog.is-about,.folder-dialog.is-about-expanded{width:calc(100vw - 16px);max-height:94vh;border-radius:18px}
+  .folder-dialog.is-about .folder-content,.folder-dialog.is-about-expanded .folder-content{max-height:calc(94vh - 52px)}
+  .about-preview{min-height:520px;padding:22px 28px 34px}
+  .about-preview-body{padding-top:38px}
+  .about-preview-actions{left:28px;right:28px}
+  .about-full{padding:25px 25px 58px}
+  .about-full p{font-size:.96rem}
+}
+@media(prefers-reduced-motion:reduce){.folder-dialog.is-about{transition:none}}
