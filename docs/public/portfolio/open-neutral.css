@@ -1,0 +1,85 @@
+/* Opened objects become focused paper surfaces; the desktop stays visible behind them. */
+dialog:is(.folder-dialog,.resume-dialog,.video-dialog,.cooking-dialog,.evidence-viewer){
+  --accent:#81758f;
+  --muted:#68666b;
+  --line:#e0dde1;
+  --wash:#f3f1f4;
+  color:#2d2c30;
+  background:#faf9f8;
+  border-color:#e5e2e5;
+  box-shadow:0 30px 100px rgba(35,32,38,.19),0 3px 16px rgba(35,32,38,.07);
+}
+dialog:is(.folder-dialog,.resume-dialog,.video-dialog,.cooking-dialog,.evidence-viewer)::backdrop{
+  background:rgba(238,237,238,.7);
+  -webkit-backdrop-filter:blur(18px) saturate(.28);
+  backdrop-filter:blur(18px) saturate(.28);
+}
+.folder-dialog{width:min(860px,calc(100vw - 36px))}
+.folder-dialog.is-detail{width:min(1120px,calc(100vw - 44px))}
+.folder-dialog .dialog-bar,.resume-dialog .dialog-bar,.video-dialog .dialog-bar{background:#f5f4f3;border-color:#e4e1e4;color:#4b4850}
+.folder-dialog .folder-preview{grid-template-columns:205px minmax(0,1fr);min-height:390px;background:#faf9f8}
+.folder-dialog .folder-preview::before{background:#e9e5ee}
+.folder-dialog .folder-preview-art img{height:230px;filter:drop-shadow(0 20px 18px rgba(47,43,52,.16))}
+.folder-dialog .folder-preview-eyebrow{color:#877d8d}
+.folder-dialog .folder-preview p{color:#66636a}
+.folder-dialog .folder-preview-points li{background:#f3f1f5;border-color:#e4dfe9;color:#61576d}
+.folder-dialog .folder-preview-more{background:#827591;color:#fff}
+.folder-dialog .folder-preview-more:hover,.folder-dialog .folder-preview-more:focus-visible{background:#6d607d}
+.folder-dialog .folder-content :is(.case,.about){background:transparent;color:#2d2c30}
+.folder-dialog .folder-content .title-row em{color:#867a98}
+.folder-dialog .folder-content :is(.case-head>a,.project-output-source a){color:#74698a}
+.folder-dialog .folder-content :is(.camel-evidence-metrics,.camel-practice-notes,.camel-research-notes,.project-output-notes,.yuncai-review){background:#f7f6f7;border-color:#e7e3e8}
+.folder-dialog .folder-content :is(.camel-practice-steps li,.camel-research-next,.scope-flow b){background:#f0eef2;border-color:#e3dfe5;color:#58515e}
+.folder-dialog .folder-content :is(.yuncai-work,.yuncai-scope,.project-output-grid article,.camel-practice-examples article,.camel-research-grid article,.evidence-card){background:#fff;border-color:#e8e5e9;box-shadow:0 5px 18px rgba(39,35,44,.045)}
+.folder-dialog .folder-content :is(.project-output-head h3,.project-output-grid b,.camel-practice-heading h3,.camel-practice-steps b,.camel-practice-examples h4,.camel-research-notes summary,.camel-research-grid b,.evidence-section h3,.evidence-section summary,.evidence-card strong){color:#3b3740}
+.folder-dialog .folder-content :is(.project-output-head span,.camel-practice-heading span,.camel-practice-examples article>span,.yuncai-work>span,.yuncai-scope>span,.camel-evidence-metrics>p,.camel-research-next b){color:#857991}
+.folder-dialog .folder-content :is(.project-output-head p,.project-output-grid p,.camel-practice-heading p,.camel-practice-steps p,.camel-practice-examples p,.camel-research-grid p,.camel-research-intro,.evidence-intro,.evidence-card small,.yuncai-work p,.yuncai-scope p){color:#6b6770}
+.folder-dialog .folder-content .camel-evidence-metrics strong,.folder-dialog .folder-content .case-agent .agent-stats strong,.folder-dialog .folder-content .case-agent .agent-copy h3{color:#746783}
+.folder-dialog .folder-content .camel-evidence-metrics small,.folder-dialog .folder-content .camel-evidence-metrics>small{color:#77717b}
+.folder-dialog .folder-content .camel-evidence-metrics span+span{border-color:#e3dfe5}
+.folder-dialog .folder-content .number-row strong{color:#746783}
+.folder-dialog .folder-content .case-agent .agent-flow b{background:#eeebf1;color:#3b3740}
+.folder-dialog .folder-content .case-agent .agent-flow>*{border-color:#e3dfe5}
+.folder-dialog .folder-content .scope-flow i{color:#9e94a5}
+.folder-dialog .folder-content .target-roles-jump{background:#f2eff5;border-color:#ded7e5;color:#665b75}
+.folder-dialog .folder-content .target-roles-jump:hover{background:#e9e3ef}
+.folder-dialog .folder-content .evidence-image-button{background:#f3f1f3}
+.resume-dialog .resume-stage{background:radial-gradient(circle at 26% 7%,#f8f6fa,#f0eff1 62%,#ecebed)}
+.resume-dialog .resume-paper{border-color:#e2dfe4;box-shadow:0 22px 48px rgba(44,39,48,.16)}
+.resume-dialog .resume-pdf-link{background:#fff;border-color:#dfd8e5;color:#6c5d7e}
+.resume-dialog .resume-pdf-link:hover,.resume-dialog .resume-pdf-link:focus-visible{background:#f1edf5;color:#594b6b}
+.video-dialog .video-note{background:#f3f0f6;border-color:#e4dfea}
+.video-dialog .video-note:nth-child(2){background:#f3f1f4;border-color:#e2dfe5}
+.video-dialog .video-note:nth-child(2)::after{background:linear-gradient(225deg,#e3dee8 0 49%,transparent 50%)}
+.video-dialog .video-note:nth-child(2) .video-note-number{color:#746883}
+.cooking-dialog .cooking-close,.evidence-viewer .evidence-viewer-bar button{background:#f2f0f3;border-color:#e1dce6;color:#5e5665}
+.cooking-dialog .cooking-close:hover,.cooking-dialog .cooking-close:focus-visible{background:#eae5ef;outline-color:#aa9bb8}
+.cooking-dialog .cooking-loading output,.cooking-dialog .cooking-gallery figcaption{color:#82758e}
+.cooking-dialog .cooking-track{background:#ebe8ed}
+.cooking-dialog .cooking-track span{background:#a596b5}
+.cooking-dialog .cooking-gallery img{background:#f1eff3;border-color:#e6e2e9}
+.evidence-viewer .evidence-viewer-nav button{background:#fff;border-color:#e3dfe6;color:#5b5362}
+.evidence-viewer .evidence-viewer-bar{color:#77717d}
+
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  dialog[open]::after{background:radial-gradient(circle 310px at var(--ambient-local-x,50%) var(--ambient-local-y,30%),rgba(255,255,255,.34) 0%,rgba(233,225,243,.17) 42%,transparent 76%)}
+  .resume-dialog[open],.video-dialog[open],.evidence-viewer[open]{animation:paper-focus-in .48s cubic-bezier(.17,.82,.26,1) both;transform-origin:center}
+  .cooking-dialog[open]{animation:paper-focus-in .5s cubic-bezier(.17,.82,.26,1) both;transform-origin:center}
+  .cooking-dialog.is-closing{animation:paper-focus-out .34s cubic-bezier(.45,0,.8,.3) both}
+}
+@keyframes paper-focus-in{
+  0%{opacity:.38;transform:translate(var(--focus-dx,0px),var(--focus-dy,0px)) scale(.34)}
+  68%{opacity:1;transform:translateY(-5px) scale(1.012)}
+  100%{opacity:1;transform:none}
+}
+@keyframes paper-focus-out{
+  from{opacity:1;transform:none}
+  to{opacity:0;transform:translate(var(--focus-dx,0px),var(--focus-dy,0px)) scale(.34)}
+}
+@media(max-width:760px){
+  .folder-dialog{width:calc(100vw - 18px)}
+  .folder-dialog.is-detail{width:calc(100vw - 16px)}
+  .folder-dialog .folder-preview{grid-template-columns:1fr;min-height:0}
+  .folder-dialog .folder-preview-art img{height:112px}
+}
+@media(prefers-reduced-motion:reduce){.resume-dialog[open],.video-dialog[open],.evidence-viewer[open]{animation:none}}
